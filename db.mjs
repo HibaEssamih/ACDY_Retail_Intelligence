@@ -64,7 +64,9 @@ export function list(db) {
     }));
 }
 export function connect() {
-  const db = new DatabaseSync("acdy.sqlite");
+  const db = new DatabaseSync(
+  process.env.VERCEL ? "/tmp/acdy.sqlite" : "acdy.sqlite"
+);
   db.exec("PRAGMA foreign_keys=ON; PRAGMA busy_timeout=5000");
   db.exec(readFileSync("migration.sql", "utf8"));
   for (const { payload } of db.prepare("SELECT payload FROM studies").all()) {

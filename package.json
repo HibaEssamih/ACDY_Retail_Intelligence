@@ -35,6 +35,9 @@
     "react-dom": "^19.3.1",
     "typescript": "^5.9.3"
   },
+  "engines": {
+  "node": "24.x"
+},
   "devDependencies": {
     "@types/leaflet": "^1.9.23",
     "@types/leaflet.heat": "^0.2.5",
