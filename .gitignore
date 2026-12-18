@@ -1,0 +1,50 @@
+# Dependencies and Next.js builds
+node_modules/
+.next/
+out/
+dist/
+.vercel/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# SQLite databases, journals and backups
+*.sqlite
+*.sqlite-*
+*.sqlite.*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+
+# Local files and generated reports
+/upload/
+/exports/
+/ACDY-Retail-Intelligence*.zip
+/ACDY-*.pdf
+/ACDY-*.xlsx
+/ACDY-*.csv
+
+# Test runs and caches
+coverage/
+playwright-report/
+test-results/
+__pycache__/
+*.pyc
+.venv/
+*.log
+.eslintcache
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
